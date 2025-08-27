@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(to bottom, #2c3e50, #34495e);
+  color: #fff;
+}
+
+/* Contenedor */
+.contenedor {
+  width: 90%;
+  margin: auto;
+  box-shadow: 0 0 15px rgba(0,0,0,0.7);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 20px;
+  font-family: 'Lobster', cursive;
+  font-size: 2.8em;
+  color: #f39c12;
+  text-shadow: 3px 3px 6px #000;
+  background: linear-gradient(to right, #8e44ad, #3498db);
+}
+
+/* Botonera */
+nav {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to right, #2c3e50, #1a252f);
+  padding: 15px;
+}
+nav a {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #f39c12;
+  text-shadow: 2px 2px 5px black;
+}
+
+/* Centro con cajas */
+.centro {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.caja {
+  width: 280px;
+  margin: 15px;
+  padding: 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  transition: transform 0.3s;
+}
+.caja:hover {
+  transform: scale(1.05);
+}
+.caja h2 {
+  font-family: 'Lobster', cursive;
+  color: #f39c12;
+  text-shadow: 2px 2px 5px #000;
+}
+.caja img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.caja a {
+  color: #1abc9c;
+  font-weight: bold;
+  text-decoration: none;
+}
+.caja a:hover {
+  text-decoration: underline;
+}
+
+/* Tabla */
+.titulo-tabla {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 2em;
+  color: #f39c12;
+  text-shadow: 2px 2px 5px #000;
+}
+
+table {
+  width: 85%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  border-radius: 10px;
+  overflow: hidden;
+  color: #333;
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+}
+th {
+  background: linear-gradient(to right, #00796b, #004d40);
+  color: white;
+  font-weight: 600;
+}
+tr:nth-child(even) {
+  background: #e0f2f1;
+}
+tr:hover {
+  background: #b2dfdb;
+  transition: 0.3s;
+}
+
+.caja2 {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+/* Pie */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1a252f;
+  color: #fff;
+  font-size: 0.9em;
+  box-shadow: 0 -3px 8px rgba(0,0,0,0.6);
+  margin-top: 40px;
+}
